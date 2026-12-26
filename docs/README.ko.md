@@ -1,6 +1,6 @@
-<p align="center"><img src="assets/forge.png" width="100" alt="TFC Blacksmith Assistant"></p>
+<p align="center"><img src="../assets/forge.png" width="100" alt="TFC Blacksmith Assistant"></p>
 
-| [English](README.md) | **✓ 한국어** | [日本語](README.ja.md) | [简体中文](README.zh-Hans.md) | [繁體中文](README.zh-Hant.md) | [Русский](README.ru.md) |
+| [English](../README.md) | **✓ 한국어** | [日本語](README.ja.md) | [简体中文](README.zh-Hans.md) | [繁體中文](README.zh-Hant.md) | [Русский](README.ru.md) |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 
 <h1 align="center">TFC Blacksmith Assistant</h1>
@@ -16,7 +16,7 @@
 | **[⬇ Portable](https://github.com/wnsdljun/TFC-Blacksmith-Assistant/releases/download/v0.9.1/TFCForge-v0.9.1-win-x64-Portable.exe)** | 65.46 MB | 런타임 포함. 설치 없이 바로 실행합니다. |
 | **[⬇ Lite](https://github.com/wnsdljun/TFC-Blacksmith-Assistant/releases/download/v0.9.1/TFCForge-v0.9.1-win-x64-Lite.exe)** | 0.79 MB | 다음 런타임의 x64 버전이 필요합니다. [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) |
 
-[전체 버전](https://github.com/wnsdljun/TFC-Blacksmith-Assistant/releases) · [변경 기록](CHANGELOG.md) · [오류 제보하기](https://github.com/wnsdljun/TFC-Blacksmith-Assistant/issues/new?template=bug_report.yml)
+[전체 버전](https://github.com/wnsdljun/TFC-Blacksmith-Assistant/releases) · [변경 기록](../CHANGELOG.md) · [오류 제보하기](https://github.com/wnsdljun/TFC-Blacksmith-Assistant/issues/new?template=bug_report.yml)
 
 ## 시작하기
 
@@ -52,7 +52,7 @@
 
 `%LOCALAPPDATA%\TFCForge\Languages`
 
-[简体中文](Languages/zh-Hans.json) · [繁體中文](Languages/zh-Hant.json) · [Русский](Languages/ru.json) · [번역 양식](TranslationTemplate.json)
+[简体中文](../Languages/zh-Hans.json) · [繁體中文](../Languages/zh-Hant.json) · [Русский](../Languages/ru.json) · [번역 양식](../TranslationTemplate.json)
 
 </details>
 

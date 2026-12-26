@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/forge.png" width="100" alt="TFC Blacksmith Assistant"></p>
 
-| **✓ English** | [한국어](README.ko.md) | [日本語](README.ja.md) | [简体中文](README.zh-Hans.md) | [繁體中文](README.zh-Hant.md) | [Русский](README.ru.md) |
+| **✓ English** | [한국어](docs/README.ko.md) | [日本語](docs/README.ja.md) | [简体中文](docs/README.zh-Hans.md) | [繁體中文](docs/README.zh-Hant.md) | [Русский](docs/README.ru.md) |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 
 <h1 align="center">TFC Blacksmith Assistant</h1>

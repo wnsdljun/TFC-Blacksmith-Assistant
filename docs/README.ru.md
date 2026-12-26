@@ -1,6 +1,6 @@
-<p align="center"><img src="assets/forge.png" width="100" alt="TFC Blacksmith Assistant"></p>
+<p align="center"><img src="../assets/forge.png" width="100" alt="TFC Blacksmith Assistant"></p>
 
-| [English](README.md) | [한국어](README.ko.md) | [日本語](README.ja.md) | [简体中文](README.zh-Hans.md) | [繁體中文](README.zh-Hant.md) | **✓ Русский** |
+| [English](../README.md) | [한국어](README.ko.md) | [日本語](README.ja.md) | [简体中文](README.zh-Hans.md) | [繁體中文](README.zh-Hant.md) | **✓ Русский** |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 
 <h1 align="center">TFC Blacksmith Assistant</h1>
@@ -16,7 +16,7 @@
 | **[⬇ Portable](https://github.com/wnsdljun/TFC-Blacksmith-Assistant/releases/download/v0.9.1/TFCForge-v0.9.1-win-x64-Portable.exe)** | 65.46 MB | Среда выполнения включена. Установка не нужна. |
 | **[⬇ Lite](https://github.com/wnsdljun/TFC-Blacksmith-Assistant/releases/download/v0.9.1/TFCForge-v0.9.1-win-x64-Lite.exe)** | 0.79 MB | Требуется версия x64 следующей среды [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) |
 
-[Все версии](https://github.com/wnsdljun/TFC-Blacksmith-Assistant/releases) · [История изменений](CHANGELOG.md) · [Сообщить об ошибке](https://github.com/wnsdljun/TFC-Blacksmith-Assistant/issues/new?template=bug_report.yml)
+[Все версии](https://github.com/wnsdljun/TFC-Blacksmith-Assistant/releases) · [История изменений](../CHANGELOG.md) · [Сообщить об ошибке](https://github.com/wnsdljun/TFC-Blacksmith-Assistant/issues/new?template=bug_report.yml)
 
 ## Первые шаги
 
@@ -52,7 +52,7 @@
 
 `%LOCALAPPDATA%\TFCForge\Languages`
 
-[简体中文](Languages/zh-Hans.json) · [繁體中文](Languages/zh-Hant.json) · [Русский](Languages/ru.json) · [Шаблон перевода](TranslationTemplate.json)
+[简体中文](../Languages/zh-Hans.json) · [繁體中文](../Languages/zh-Hant.json) · [Русский](../Languages/ru.json) · [Шаблон перевода](../TranslationTemplate.json)
 
 </details>
 
