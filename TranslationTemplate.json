@@ -114,5 +114,11 @@
   "fast": "Fast",
   "moderate": "Moderate",
   "slow": "Slow",
-  "customSpeed": "Custom"
+  "customSpeed": "Custom",
+  "langBuiltIn": "Built in",
+  "langInstalled": "Installed",
+  "langDownload": "Download",
+  "langLoading": "Loading…",
+  "langRetry": "Retry",
+  "langFailed": "Download failed. Check your connection and select the language again."
 }

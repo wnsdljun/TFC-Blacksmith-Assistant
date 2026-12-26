@@ -114,5 +114,11 @@
   "fast": "快速",
   "moderate": "适中",
   "slow": "慢速",
-  "customSpeed": "自定义"
+  "customSpeed": "自定义",
+  "langBuiltIn": "内置",
+  "langInstalled": "已安装",
+  "langDownload": "下载",
+  "langLoading": "加载中…",
+  "langRetry": "重试",
+  "langFailed": "下载失败。请检查网络连接，然后重新选择语言。"
 }

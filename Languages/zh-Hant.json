@@ -114,5 +114,11 @@
   "fast": "快速",
   "moderate": "適中",
   "slow": "慢速",
-  "customSpeed": "自訂"
+  "customSpeed": "自訂",
+  "langBuiltIn": "內建",
+  "langInstalled": "已安裝",
+  "langDownload": "下載",
+  "langLoading": "載入中…",
+  "langRetry": "重試",
+  "langFailed": "下載失敗。請檢查網路連線，再次選取語言。"
 }
