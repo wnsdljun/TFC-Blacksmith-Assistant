@@ -5,7 +5,7 @@
 
 <h1 align="center">TFC Blacksmith Assistant</h1>
 <p align="center">從目前刻度計算最短鍛造步驟，並自動執行每次操作。</p>
-<p align="center"><strong>Windows x64 · TerraFirmaCraft 1.20.x · v0.9.1</strong></p>
+<p align="center"><strong>Windows x64 · TerraFirmaCraft 1.20.x · v0.9.2</strong></p>
 
 ## 下載
 
@@ -13,8 +13,8 @@
 
 | Windows x64 | 大小 | 如何選擇 |
 |:---|---:|:---|
-| **[⬇ Portable](https://github.com/wnsdljun/TFC-Blacksmith-Assistant/releases/download/v0.9.1/TFCForge-v0.9.1-win-x64-Portable.exe)** | 65.46 MB | 已包含執行階段，無須安裝。 |
-| **[⬇ Lite](https://github.com/wnsdljun/TFC-Blacksmith-Assistant/releases/download/v0.9.1/TFCForge-v0.9.1-win-x64-Lite.exe)** | 0.79 MB | 需要下列執行階段的 x64 版本 [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) |
+| **[⬇ Portable](https://github.com/wnsdljun/TFC-Blacksmith-Assistant/releases/download/v0.9.2/TFCForge-v0.9.2-win-x64-Portable.exe)** | 65.47 MB | 已包含執行階段，無須安裝。 |
+| **[⬇ Lite](https://github.com/wnsdljun/TFC-Blacksmith-Assistant/releases/download/v0.9.2/TFCForge-v0.9.2-win-x64-Lite.exe)** | 0.80 MB | 需要下列執行階段的 x64 版本 [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) |
 
 [所有版本](https://github.com/wnsdljun/TFC-Blacksmith-Assistant/releases) · [更新紀錄](../CHANGELOG.md) · [回報錯誤](https://github.com/wnsdljun/TFC-Blacksmith-Assistant/issues/new?template=bug_report.yml)
 
@@ -44,6 +44,8 @@
 ### 語言
 
 地球圖示選單預設使用 Windows 顯示語言。內建韓文、英文與日文。選取標有 **↓ 下載** 的語言即可安裝並切換，之後可離線使用。若失敗請重新選取。自動模式找不到翻譯時使用英文。
+
+每 24 小時檢查一次語言清單。按下 **重新整理** 後需等待 60 秒。只更新已安裝且有變動的官方翻譯，保留手動修改的檔案。
 
 <details>
 <summary>離線安裝</summary>

@@ -5,7 +5,7 @@
 
 <h1 align="center">TFC Blacksmith Assistant</h1>
 <p align="center">Find the shortest forging sequence from your current gauge and automate each strike.</p>
-<p align="center"><strong>Windows x64 · TerraFirmaCraft 1.20.x · v0.9.1</strong></p>
+<p align="center"><strong>Windows x64 · TerraFirmaCraft 1.20.x · v0.9.2</strong></p>
 
 ## Download
 
@@ -13,8 +13,8 @@ Both editions share features and settings. If unsure, pick Portable.
 
 | Windows x64 | Size | Choose one edition |
 |:---|---:|:---|
-| **[⬇ Portable](https://github.com/wnsdljun/TFC-Blacksmith-Assistant/releases/download/v0.9.1/TFCForge-v0.9.1-win-x64-Portable.exe)** | 65.46 MB | Includes the runtime. Download and run. |
-| **[⬇ Lite](https://github.com/wnsdljun/TFC-Blacksmith-Assistant/releases/download/v0.9.1/TFCForge-v0.9.1-win-x64-Lite.exe)** | 0.79 MB | Requires the x64 version of [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) |
+| **[⬇ Portable](https://github.com/wnsdljun/TFC-Blacksmith-Assistant/releases/download/v0.9.2/TFCForge-v0.9.2-win-x64-Portable.exe)** | 65.47 MB | Includes the runtime. Download and run. |
+| **[⬇ Lite](https://github.com/wnsdljun/TFC-Blacksmith-Assistant/releases/download/v0.9.2/TFCForge-v0.9.2-win-x64-Lite.exe)** | 0.80 MB | Requires the x64 version of [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) |
 
 [Releases](https://github.com/wnsdljun/TFC-Blacksmith-Assistant/releases) · [Changelog](CHANGELOG.md) · [Report a bug](https://github.com/wnsdljun/TFC-Blacksmith-Assistant/issues/new?template=bug_report.yml)
 
@@ -46,6 +46,8 @@ Tested with **TerraFirma: Rebirth 2**. Only TFC anvils with the default or a sim
 ### Languages
 
 The globe menu follows Windows by default. Korean, English and Japanese are built in. Select a language marked **↓ Download** to install and apply it. Installed translations work offline. If a download fails, select the language again. Automatic mode falls back to English.
+
+The language catalog refreshes every 24 hours. **Refresh** checks it now and then waits 60 seconds. Only changed, installed official translations are updated. Custom files are preserved.
 
 <details>
 <summary>Offline setup</summary>

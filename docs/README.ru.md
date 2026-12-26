@@ -5,7 +5,7 @@
 
 <h1 align="center">TFC Blacksmith Assistant</h1>
 <p align="center">Рассчитайте кратчайшую последовательность действий от текущего положения указателя и автоматизируйте ковку.</p>
-<p align="center"><strong>Windows x64 · TerraFirmaCraft 1.20.x · v0.9.1</strong></p>
+<p align="center"><strong>Windows x64 · TerraFirmaCraft 1.20.x · v0.9.2</strong></p>
 
 ## Скачать
 
@@ -13,8 +13,8 @@
 
 | Windows x64 | Размер | Какую версию выбрать |
 |:---|---:|:---|
-| **[⬇ Portable](https://github.com/wnsdljun/TFC-Blacksmith-Assistant/releases/download/v0.9.1/TFCForge-v0.9.1-win-x64-Portable.exe)** | 65.46 MB | Среда выполнения включена. Установка не нужна. |
-| **[⬇ Lite](https://github.com/wnsdljun/TFC-Blacksmith-Assistant/releases/download/v0.9.1/TFCForge-v0.9.1-win-x64-Lite.exe)** | 0.79 MB | Требуется версия x64 следующей среды [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) |
+| **[⬇ Portable](https://github.com/wnsdljun/TFC-Blacksmith-Assistant/releases/download/v0.9.2/TFCForge-v0.9.2-win-x64-Portable.exe)** | 65.47 MB | Среда выполнения включена. Установка не нужна. |
+| **[⬇ Lite](https://github.com/wnsdljun/TFC-Blacksmith-Assistant/releases/download/v0.9.2/TFCForge-v0.9.2-win-x64-Lite.exe)** | 0.80 MB | Требуется версия x64 следующей среды [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) |
 
 [Все версии](https://github.com/wnsdljun/TFC-Blacksmith-Assistant/releases) · [История изменений](../CHANGELOG.md) · [Сообщить об ошибке](https://github.com/wnsdljun/TFC-Blacksmith-Assistant/issues/new?template=bug_report.yml)
 
@@ -44,6 +44,8 @@
 ### Языки
 
 Меню с глобусом по умолчанию использует язык Windows. Корейский, английский и японский встроены. Выберите **↓ Скачать** для установки и применения перевода. После установки интернет не нужен. При ошибке повторите выбор. В автоматическом режиме при отсутствии перевода используется английский.
+
+Список языков проверяется каждые 24 часа. После нажатия «Обновить» подождите 60 секунд. Обновляются только изменившиеся официальные переводы из числа установленных. Ваши правки сохраняются.
 
 <details>
 <summary>Ручная установка</summary>

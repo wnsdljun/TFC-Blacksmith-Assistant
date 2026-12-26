@@ -1,5 +1,9 @@
 # TFC Blacksmith Assistant
 
+## 0.9.2
+
+- Cache the language catalog for 24 hours. Refresh manually with a 60-second cooldown. Update installed official packs only when changed and keep local edits.
+
 ## 0.9.1
 
 - The globe menu shows built-in, installed and downloadable languages. Retry failed downloads without losing your current language.

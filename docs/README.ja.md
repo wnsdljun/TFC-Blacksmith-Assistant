@@ -5,7 +5,7 @@
 
 <h1 align="center">TFC Blacksmith Assistant</h1>
 <p align="center">現在のゲージから最短の鍛造手順を計算し、各操作を自動化します。</p>
-<p align="center"><strong>Windows x64 · TerraFirmaCraft 1.20.x · v0.9.1</strong></p>
+<p align="center"><strong>Windows x64 · TerraFirmaCraft 1.20.x · v0.9.2</strong></p>
 
 ## ダウンロード
 
@@ -13,8 +13,8 @@
 
 | Windows x64 | サイズ | 版の選び方 |
 |:---|---:|:---|
-| **[⬇ Portable](https://github.com/wnsdljun/TFC-Blacksmith-Assistant/releases/download/v0.9.1/TFCForge-v0.9.1-win-x64-Portable.exe)** | 65.46 MB | ランタイム同梱。インストール不要です。 |
-| **[⬇ Lite](https://github.com/wnsdljun/TFC-Blacksmith-Assistant/releases/download/v0.9.1/TFCForge-v0.9.1-win-x64-Lite.exe)** | 0.79 MB | 次のランタイムの x64 版が必要です。 [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) |
+| **[⬇ Portable](https://github.com/wnsdljun/TFC-Blacksmith-Assistant/releases/download/v0.9.2/TFCForge-v0.9.2-win-x64-Portable.exe)** | 65.47 MB | ランタイム同梱。インストール不要です。 |
+| **[⬇ Lite](https://github.com/wnsdljun/TFC-Blacksmith-Assistant/releases/download/v0.9.2/TFCForge-v0.9.2-win-x64-Lite.exe)** | 0.80 MB | 次のランタイムの x64 版が必要です。 [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) |
 
 [リリース](https://github.com/wnsdljun/TFC-Blacksmith-Assistant/releases) · [変更履歴](../CHANGELOG.md) · [不具合を報告](https://github.com/wnsdljun/TFC-Blacksmith-Assistant/issues/new?template=bug_report.yml)
 
@@ -44,6 +44,8 @@
 ### 言語
 
 地球アイコンの初期設定は Windows の表示言語です。韓国語、英語、日本語は内蔵です。**↓ ダウンロード** を選ぶとすぐに適用され、オフラインでも使えます。失敗したら再度選択してください。自動選択で翻訳がない場合は英語になります。
+
+言語一覧を24時間ごとに確認します。**更新** 後は60秒待ってください。インストール済みの公式翻訳に変更があった場合のみ更新し、手動で編集したファイルは保持します。
 
 <details>
 <summary>オフライン設定</summary>

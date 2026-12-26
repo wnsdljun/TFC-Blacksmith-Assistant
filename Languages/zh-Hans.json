@@ -120,5 +120,7 @@
   "langDownload": "下载",
   "langLoading": "加载中…",
   "langRetry": "重试",
-  "langFailed": "下载失败。请检查网络连接，然后重新选择语言。"
+  "langFailed": "下载失败。请检查网络连接，然后重新选择语言。",
+  "catalogOK": "已是最新版本",
+  "catalogError": "刷新失败，已保留原文件。"
 }

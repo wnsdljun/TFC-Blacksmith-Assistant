@@ -120,5 +120,7 @@
   "langDownload": "Download",
   "langLoading": "Loading…",
   "langRetry": "Retry",
-  "langFailed": "Download failed. Check your connection and select the language again."
+  "langFailed": "Download failed. Check your connection and select the language again.",
+  "catalogOK": "Up to date",
+  "catalogError": "Refresh failed. Existing files were kept."
 }
