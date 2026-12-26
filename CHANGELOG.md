@@ -1,5 +1,10 @@
 # TFC Blacksmith Assistant
 
+## 0.9.1
+
+- The globe menu shows built-in, installed and downloadable languages. Retry failed downloads without losing your current language.
+- The language list refreshes from GitHub and remains available offline. Switch between six guides below the app icon in the README.
+
 ## [0.9.0](https://github.com/wnsdljun/TFC-Blacksmith-Assistant/releases/tag/v0.9.0)
 
 First public release for Windows x64 · Windows x64 첫 공개 버전
