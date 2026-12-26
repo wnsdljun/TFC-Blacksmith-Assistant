@@ -1,0 +1,52 @@
+name: Bug report · 오류 제보
+description: Report a crash, incorrect reading or unexpected behavior. 오류나 오작동을 알려주세요.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Reports are public. Remove personal information from screenshots and logs.
+        제보는 공개됩니다. 스크린샷과 로그에서 개인정보를 지워 주세요.
+  - type: input
+    id: version
+    attributes:
+      label: App version · 앱 버전
+      placeholder: "v0.9.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Edition · 실행 파일
+      options:
+        - Portable
+        - Lite
+        - Other or unknown · 기타 또는 모름
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened? · 문제 상황
+      description: Include the expected result, actual result and exact error if available. 기대한 결과, 실제 결과와 오류 문구를 적어 주세요.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce · 재현 순서
+      placeholder: |
+        1.
+        2.
+        3.
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment · 사용 환경
+      description: Windows, Minecraft, TFC, modpack, resource pack, resolution, GUI scale and Windows display scaling.
+      placeholder: Windows 11, TFC 1.20.x, TerraFirma Rebirth 2, 1920×1080, GUI 3, 125%
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshot or log excerpt · 캡처 또는 로그 일부
+      description: For detection errors, include the full anvil at original scale. 인식 오류라면 모루 전체를 원본 배율로 첨부해 주세요. 로그는 폴더 아이콘 → Logs에서 확인하세요.
